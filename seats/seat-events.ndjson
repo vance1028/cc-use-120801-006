@@ -1,0 +1,10 @@
+{"k":"device","id":"keys","boot":"usb-2","tick":0}
+{"k":"device","id":"stylus","boot":"bt-4","tick":0}
+{"k":"window","surface":"draft","display":"inner","tick":1}
+{"k":"window","surface":"inbox","display":"external","tick":1}
+{"k":"focus","surface":"draft","tick":3}
+{"k":"key","id":"keys","boot":"usb-2","seq":8,"code":"AltLeft","phase":"press","tick":12}
+{"k":"composition","session":"ime-3","surface":"draft","phase":"prepared","text":"春","tick":13}
+{"k":"pointer","id":"stylus","boot":"bt-4","seq":8,"phase":"down","tick":14}
+{"k":"focus","surface":"inbox","tick":16}
+{"k":"device","id":"keys","boot":"usb-3","tick":22}
